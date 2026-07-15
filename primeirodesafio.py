@@ -20,8 +20,10 @@ elif escolha == 3 and escolhapc == 1:
     print("PC ganhou!!")
 elif escolha == 3 and escolhapc == 2:
     print("Você ganhou!!")
-else: 
+elif escolha == escolhapc: 
     print("empate")
+else:
+    print("Digita um numero entre as opções random")
 
 print(f"minha escolha {escolha}")
 print(f"escolha maquina {escolhapc}") 
